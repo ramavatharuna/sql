@@ -1,0 +1,10 @@
+CREATE VIEW PatientHistory AS
+SELECT
+p.patient_name,
+d.doctor_name,
+a.appointment_date
+FROM Patients p
+JOIN Appointments a
+ON p.patient_id=a.patient_id
+JOIN Doctors d
+ON d.doctor_id=a.doctor_id;

@@ -1,0 +1,8 @@
+SELECT d.doctor_name,
+COUNT(*) AS total_patients
+FROM Doctors d
+JOIN Appointments a
+ON d.doctor_id=a.doctor_id
+GROUP BY d.doctor_name
+ORDER BY total_patients DESC
+LIMIT 5;

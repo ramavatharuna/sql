@@ -1,0 +1,35 @@
+Patients 
+patient_id (PK)
+patient_name
+gender
+age
+phone
+city
+
+Doctors
+doctor_id (PK)
+doctor_name
+specialization
+experience
+consultation_fee
+
+Appointments
+appointment_id (PK)
+patient_id (FK)
+doctor_id (FK)
+appointment_date
+status
+
+Prescriptions
+prescription_id (PK)
+appointment_id (FK)
+medicine
+dosage
+days
+
+Billing 
+bill_id (PK)
+appointment_id (FK)
+amount
+payment_status
+payment_date

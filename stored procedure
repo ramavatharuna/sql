@@ -1,0 +1,9 @@
+DELIMITER //
+
+CREATE PROCEDURE GetPatientHistory(IN pid INT)
+BEGIN
+SELECT *
+FROM Appointments
+WHERE patient_id=pid;
+END //
+DELIMITER ;
